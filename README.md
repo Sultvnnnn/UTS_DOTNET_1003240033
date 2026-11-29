@@ -75,5 +75,6 @@ Models/         Entitas database
 
 ## Identitas
 
-- NRP: `1003240033`
+- Nama: Sultan Abdul Fatah
+- NIM: `1003240033`
 - Mata Kuliah: Pemrograman .NET
